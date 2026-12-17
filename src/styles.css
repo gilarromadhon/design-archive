@@ -366,9 +366,6 @@ h2 {
   object-fit: cover;
   transition: transform 1.2s var(--expo);
 }
-.tile-media:hover img {
-  transform: scale(1.07);
-}
 .tile-cap {
   display: flex;
   gap: 10px;
@@ -385,11 +382,24 @@ h2 {
   transform: translateY(105%);
   transition: transform 0.7s var(--expo);
 }
-.tile:has(.tile-media:hover) .tile-title {
-  transform: none;
+/* Efek hover hanya untuk mouse: di layar sentuh, menyentuh saat menggeser
+   memicu :hover yang "nempel" (zoom, tile lain meredup, judul muncul) */
+@media (hover: hover) and (pointer: fine) {
+  .tile-media:hover img {
+    transform: scale(1.07);
+  }
+  .tile:has(.tile-media:hover) .tile-title {
+    transform: none;
+  }
+  .grid:not(.is-dragging) .grid-plane:has(.tile-media:hover) .tile:not(:has(.tile-media:hover)) :is(.tile-media, .tile-cap) {
+    opacity: 0.3;
+  }
 }
-.grid:not(.is-dragging) .grid-plane:has(.tile-media:hover) .tile:not(:has(.tile-media:hover)) :is(.tile-media, .tile-cap) {
-  opacity: 0.3;
+/* Layar sentuh: tidak ada hover, jadi judul langsung tampil */
+@media (hover: none) {
+  .tile-title {
+    transform: none;
+  }
 }
 .grid-hint {
   position: absolute;
@@ -402,6 +412,53 @@ h2 {
   pointer-events: none;
   color: #fff;
   mix-blend-mode: difference;
+}
+
+.grid-zoom {
+  position: absolute;
+  left: 50%;
+  bottom: 12px;
+  z-index: 2;
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  transform: translateX(-50%);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+.grid-zoom button {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: 50%;
+  transition: background 0.5s var(--expo), color 0.5s var(--expo);
+}
+.grid-zoom button svg {
+  display: block;
+}
+@media (hover: hover) and (pointer: fine) {
+  .grid-zoom button:hover {
+    background: var(--ink);
+    color: #fff;
+  }
+}
+.grid-zoom button:active {
+  background: var(--ink);
+  color: #fff;
+}
+@media (max-width: 699px) {
+  .grid-zoom {
+    bottom: 44px;
+  }
+}
+/* zoom jauh: keterangan tile disembunyikan */
+.grid.is-far .tile-cap {
+  opacity: 0;
 }
 
 /* Daftar */

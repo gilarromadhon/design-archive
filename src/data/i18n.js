@@ -17,7 +17,7 @@ export const dict = {
     intro: { loading: 'Memuat', enter: 'Masuk ke arsip', error: 'Gagal memuat data', retry: 'Coba lagi', empty: 'Belum ada desain. Tambahkan lewat portal admin.' },
     nav: { grid: 'Grid', list: 'Daftar', gallery: 'Galeri', search: 'Cari', about: 'Tentang', skip: 'Lewati ke konten', views: 'Mode tampilan', lang: 'Bahasa' },
     cursor: { drag: 'Seret', view: 'Lihat', pick: 'Pilih', close: 'Tutup', enter: 'Masuk', next: 'Berikutnya', rotate: 'Putar', move: 'Geser', home: 'Beranda' },
-    grid: { hint: 'Seret untuk menjelajah', count: '{n} desain', aria: '{title}, desain nomor {n}' },
+    grid: { hint: 'Seret untuk menjelajah, cubit untuk zoom', zoom: 'Zoom', zoomIn: 'Perbesar', zoomOut: 'Perkecil', count: '{n} desain', aria: '{title}, desain nomor {n}' },
     cats: { all: 'Semua', nature: 'Alam', character: 'Karakter', abstract: 'Abstrak', type: 'Tipografi' },
     list: {
       filter: 'Filter kategori',
@@ -57,7 +57,7 @@ export const dict = {
     intro: { loading: 'Loading', enter: 'Enter the archive', error: 'Could not load data', retry: 'Try again', empty: 'No designs yet. Add some in the admin portal.' },
     nav: { grid: 'Grid', list: 'List', gallery: 'Gallery', search: 'Search', about: 'About', skip: 'Skip to content', views: 'View mode', lang: 'Language' },
     cursor: { drag: 'Drag', view: 'View', pick: 'Select', close: 'Close', enter: 'Enter', next: 'Next', rotate: 'Rotate', move: 'Move', home: 'Home' },
-    grid: { hint: 'Drag to explore', count: '{n} designs', aria: '{title}, design number {n}' },
+    grid: { hint: 'Drag to explore, pinch to zoom', zoom: 'Zoom', zoomIn: 'Zoom in', zoomOut: 'Zoom out', count: '{n} designs', aria: '{title}, design number {n}' },
     cats: { all: 'All', nature: 'Nature', character: 'Characters', abstract: 'Abstract', type: 'Typography' },
     list: {
       filter: 'Category filter',
