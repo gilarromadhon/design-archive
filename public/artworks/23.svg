@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+  <pattern id="dotsa23" width="14" height="14" patternUnits="userSpaceOnUse">
+    <circle cx="7" cy="7" r="3.2" fill="#222222"/>
+  </pattern>
+  <pattern id="linesa23" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="5" height="12" fill="#222222"/>
+  </pattern>
+  <clipPath id="framea23"><rect x="60" y="60" width="680" height="880" rx="6"/></clipPath>
+</defs>
+<rect width="800" height="1000" fill="#F7F0E8"/>
+<g clip-path="url(#framea23)"><rect x="60" y="60" width="680" height="880" fill="#F7F0E8"/><rect x="60" y="60" width="680" height="880" fill="url(#linesa23)" opacity=".12"/><text x="400" y="310" text-anchor="middle" font-family="Arial Black,Impact,sans-serif" font-size="190" fill="#FFCA3A" textLength="456" lengthAdjust="spacingAndGlyphs">LAUT</text><text x="392" y="300" text-anchor="middle" font-family="Arial Black,Impact,sans-serif" font-size="190" fill="#222222" textLength="456" lengthAdjust="spacingAndGlyphs">LAUT</text><text x="400" y="490.5" text-anchor="middle" font-family="Arial Black,Impact,sans-serif" font-size="190" fill="#FFCA3A" textLength="570" lengthAdjust="spacingAndGlyphs">LEPAS</text><text x="392" y="480.5" text-anchor="middle" font-family="Arial Black,Impact,sans-serif" font-size="190" fill="#6A4C93" textLength="570" lengthAdjust="spacingAndGlyphs">LEPAS</text><circle cx="640" cy="840" r="60" fill="#6A4C93"/><text x="640" y="853" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="36" fill="#F7F0E8">23</text></g>
+<rect x="60" y="60" width="680" height="880" rx="6" fill="none" stroke="#222222" stroke-width="4"/>
+</svg>

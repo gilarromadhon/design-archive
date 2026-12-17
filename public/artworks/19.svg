@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+  <pattern id="dotsa19" width="14" height="14" patternUnits="userSpaceOnUse">
+    <circle cx="7" cy="7" r="3.2" fill="#F5F5F0"/>
+  </pattern>
+  <pattern id="linesa19" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="5" height="12" fill="#F5F5F0"/>
+  </pattern>
+  <clipPath id="framea19"><rect x="60" y="60" width="680" height="880" rx="6"/></clipPath>
+</defs>
+<rect width="800" height="1000" fill="#111111"/>
+<g clip-path="url(#framea19)"><rect x="60" y="60" width="680" height="880" fill="#111111"/><path d="M270,700 q-1.6,120 2.1,200" stroke="#F5F5F0" stroke-width="22" stroke-linecap="round" fill="none"/><path d="M335,700 q-1.9,120 -0.7,200" stroke="#F5F5F0" stroke-width="22" stroke-linecap="round" fill="none"/><path d="M400,700 q-19.8,120 -9.9,200" stroke="#F5F5F0" stroke-width="22" stroke-linecap="round" fill="none"/><path d="M465,700 q16.7,120 -9.7,200" stroke="#F5F5F0" stroke-width="22" stroke-linecap="round" fill="none"/><path d="M530,700 q3.9,120 5.4,200" stroke="#F5F5F0" stroke-width="22" stroke-linecap="round" fill="none"/><path d="M657.5,500 C660.1,544.9 623.5,601.5 593.3,640.4 C563,679.4 523,711.3 475.9,733.7 C428.8,756.1 355,790.7 310.7,774.8 C266.4,758.8 240.7,683.7 210.2,637.9 C179.7,592.1 128.9,546.8 127.8,500 C126.6,453.2 170.7,396.3 203.3,357.1 C235.9,317.9 277.1,283.4 323.6,265 C370.1,246.6 439.9,229 482.3,246.6 C524.7,264.3 548.7,328.5 577.9,370.7 C607.1,413 655,455.1 657.5,500Z" fill="#FFD400"/><path d="M640.8,500 C646.8,550.5 654.4,626.1 626.9,664.8 C599.3,703.6 526.7,718.4 475.5,732.3 C424.2,746.2 365.9,762.2 319.4,748.1 C272.9,734 227.8,689.2 196.5,647.9 C165.2,606.5 135.2,552 131.4,500 C127.7,448 142.8,377.5 174,335.8 C205.3,294.2 269,260.1 318.8,250 C368.6,240 427.6,257 472.9,275.6 C518.2,294.2 562.5,324.2 590.5,361.6 C618.5,399 634.7,449.5 640.8,500Z" fill="url(#dotsa19)" opacity=".18"/><circle cx="345" cy="456.4" r="55.3" fill="#111111" stroke="#F5F5F0" stroke-width="8"/><circle cx="353" cy="462.4" r="22.1" fill="#F5F5F0"/><circle cx="455" cy="427.8" r="53" fill="#111111" stroke="#F5F5F0" stroke-width="8"/><circle cx="463" cy="433.8" r="21.2" fill="#F5F5F0"/><path d="M300,590 Q400,677.2 500,590" fill="#F5F5F0"/><path d="M330,598 l15,30 l15,-30Z" fill="#111111"/><path d="M375,598 l15,30 l15,-30Z" fill="#111111"/><path d="M420,598 l15,30 l15,-30Z" fill="#111111"/><path d="M465,598 l15,30 l15,-30Z" fill="#111111"/></g>
+<rect x="60" y="60" width="680" height="880" rx="6" fill="none" stroke="#F5F5F0" stroke-width="4"/>
+</svg>

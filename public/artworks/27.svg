@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+  <pattern id="dotsa27" width="14" height="14" patternUnits="userSpaceOnUse">
+    <circle cx="7" cy="7" r="3.2" fill="#0B3954"/>
+  </pattern>
+  <pattern id="linesa27" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="5" height="12" fill="#0B3954"/>
+  </pattern>
+  <clipPath id="framea27"><rect x="60" y="60" width="680" height="880" rx="6"/></clipPath>
+</defs>
+<rect width="800" height="1000" fill="#E9F1F7"/>
+<g clip-path="url(#framea27)"><rect x="60" y="60" width="680" height="880" fill="#E9F1F7"/><rect x="60" y="60" width="680" height="880" fill="url(#linesa27)" opacity=".08"/><path d="M400,470 C380,640 430,780 400,940" stroke="#0B3954" stroke-width="14" fill="none"/><path d="M405,720 C480,640 590,650 620,700 C560,760 470,760 405,720Z" fill="#FFBF00"/><path d="M398,800 C320,720 210,730 180,780 C240,840 330,840 398,800Z" fill="#FFBF00"/><ellipse cx="400" cy="300" rx="62" ry="150" fill="#0B3954" transform="rotate(0 400 430)"/><ellipse cx="400" cy="300" rx="62" ry="150" fill="#FF5A5F" transform="rotate(32.7 400 430)"/><ellipse cx="400" cy="300" rx="62" ry="150" fill="#0B3954" transform="rotate(65.5 400 430)"/><ellipse cx="400" cy="300" rx="62" ry="150" fill="#FF5A5F" transform="rotate(98.2 400 430)"/><ellipse cx="400" cy="300" rx="62" ry="150" fill="#0B3954" transform="rotate(130.9 400 430)"/><ellipse cx="400" cy="300" rx="62" ry="150" fill="#FF5A5F" transform="rotate(163.6 400 430)"/><ellipse cx="400" cy="300" rx="62" ry="150" fill="#0B3954" transform="rotate(196.4 400 430)"/><ellipse cx="400" cy="300" rx="62" ry="150" fill="#FF5A5F" transform="rotate(229.1 400 430)"/><ellipse cx="400" cy="300" rx="62" ry="150" fill="#0B3954" transform="rotate(261.8 400 430)"/><ellipse cx="400" cy="300" rx="62" ry="150" fill="#FF5A5F" transform="rotate(294.5 400 430)"/><ellipse cx="400" cy="300" rx="62" ry="150" fill="#0B3954" transform="rotate(327.3 400 430)"/><circle cx="400" cy="430" r="80" fill="#E9F1F7"/><circle cx="400" cy="430" r="80" fill="url(#dotsa27)"/></g>
+<rect x="60" y="60" width="680" height="880" rx="6" fill="none" stroke="#0B3954" stroke-width="4"/>
+</svg>

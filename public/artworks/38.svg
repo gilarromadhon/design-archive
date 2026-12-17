@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+  <pattern id="dotsa38" width="14" height="14" patternUnits="userSpaceOnUse">
+    <circle cx="7" cy="7" r="3.2" fill="#16302B"/>
+  </pattern>
+  <pattern id="linesa38" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="5" height="12" fill="#16302B"/>
+  </pattern>
+  <clipPath id="framea38"><rect x="60" y="60" width="680" height="880" rx="6"/></clipPath>
+</defs>
+<rect width="800" height="1000" fill="#C9E4DE"/>
+<g clip-path="url(#framea38)"><rect x="60" y="60" width="680" height="880" fill="#C9E4DE"/><path d="M654.2,520 C651.3,573.2 617.1,632.7 581.8,672.5 C546.5,712.4 492.5,749.7 442.2,759.1 C391.8,768.4 325.7,754.3 279.5,728.7 C233.4,703 182.1,653.6 165.4,605.4 C148.6,557.2 159.6,487.6 179.2,439.6 C198.8,391.7 238.7,347.5 283.2,317.7 C327.6,287.8 393.2,254.5 445.8,260.4 C498.4,266.3 564.1,309.9 598.8,353.2 C633.6,396.4 657,466.8 654.2,520Z" fill="#F2A541"/><path d="M684.5,330 C680.1,364.5 576.4,383.8 547.8,425 C519.3,466.3 543.8,550.8 513,577.5 C482.3,604.2 408.3,596.3 363.3,585.2 C318.4,574.1 277,541.6 243.3,510.8 C209.7,479.9 174.7,441.8 161.2,400.1 C147.8,358.4 144.2,296.5 162.8,260.3 C181.3,224.2 239,212.3 272.7,183 C306.3,153.8 330.4,89.3 364.8,85 C399.1,80.8 443.8,135.5 478.7,157.6 C513.7,179.8 540.2,189.2 574.5,217.9 C608.8,246.6 689,295.5 684.5,330Z" fill="#16302B"/><ellipse cx="320" cy="520" rx="46" ry="39.49880123138428" fill="#C9E4DE"/><circle cx="326.4" cy="520" r="18" fill="#16302B"/><ellipse cx="480" cy="520" rx="46" ry="32.286620140075684" fill="#C9E4DE"/><circle cx="483.3" cy="520" r="18" fill="#16302B"/><path d="M330,650 Q400,736.8 470,650" stroke="#16302B" stroke-width="16" fill="none" stroke-linecap="round"/><circle cx="270" cy="610" r="30" fill="#D64933" opacity=".8"/><circle cx="530" cy="610" r="30" fill="#D64933" opacity=".8"/><rect x="330" y="760" width="140" height="200" fill="#F2A541"/><path d="M150,940 Q400,760 650,940Z" fill="#D64933"/></g>
+<rect x="60" y="60" width="680" height="880" rx="6" fill="none" stroke="#16302B" stroke-width="4"/>
+</svg>

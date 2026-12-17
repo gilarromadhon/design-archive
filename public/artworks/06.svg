@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+  <pattern id="dotsa6" width="14" height="14" patternUnits="userSpaceOnUse">
+    <circle cx="7" cy="7" r="3.2" fill="#FBF5F3"/>
+  </pattern>
+  <pattern id="linesa6" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="5" height="12" fill="#FBF5F3"/>
+  </pattern>
+  <clipPath id="framea6"><rect x="60" y="60" width="680" height="880" rx="6"/></clipPath>
+</defs>
+<rect width="800" height="1000" fill="#0F4C5C"/>
+<g clip-path="url(#framea6)"><rect x="60" y="60" width="680" height="880" fill="#0F4C5C"/><circle cx="400" cy="480" r="300" fill="#FBF5F3"/><circle cx="400" cy="480" r="215" fill="#E36414"/><path id="cpa6" d="M400,480 m-255,0 a255,255 0 1,1 510,0 a255,255 0 1,1 -510,0" fill="none"/><text font-family="Arial Black,Impact,sans-serif" font-size="38" letter-spacing="5" fill="#0F4C5C"><textPath href="#cpa6">SENJA • KAOS ILUSTRASI • No.06 • SENJA • KAOS ILUST</textPath></text><path d="M400,320 L435,419.4 L538.6,400 L470,480 L538.6,560 L435,540.6 L400,640 L365,540.6 L261.4,560 L330,480 L261.4,400 L365,419.4 Z" fill="#FB8B24" stroke="#FBF5F3" stroke-width="8"/><text x="400" y="890" text-anchor="middle" font-family="Arial Black,Impact,sans-serif" font-size="54" fill="#FBF5F3">SENJA</text></g>
+<rect x="60" y="60" width="680" height="880" rx="6" fill="none" stroke="#FBF5F3" stroke-width="4"/>
+</svg>

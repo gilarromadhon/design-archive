@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+  <pattern id="dotsa40" width="14" height="14" patternUnits="userSpaceOnUse">
+    <circle cx="7" cy="7" r="3.2" fill="#1A1A1A"/>
+  </pattern>
+  <pattern id="linesa40" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="5" height="12" fill="#1A1A1A"/>
+  </pattern>
+  <clipPath id="framea40"><rect x="60" y="60" width="680" height="880" rx="6"/></clipPath>
+</defs>
+<rect width="800" height="1000" fill="#FF6B35"/>
+<g clip-path="url(#framea40)"><rect x="60" y="60" width="680" height="880" fill="#FF6B35"/><rect x="60" y="90" width="170" height="170" fill="url(#dotsa40)" opacity=".9"/><rect x="240" y="100" width="150" height="150" fill="#EFEFD0"/><rect x="410" y="100" width="150" height="150" fill="#F7C59F"/><rect x="570" y="90" width="170" height="170" fill="url(#dotsa40)" opacity=".9"/><rect x="70" y="270" width="150" height="150" fill="#EFEFD0"/><circle cx="315" cy="345" r="79" fill="#F7C59F"/><path d="M400,260 L570,260 A170,170 0 0 1 400,430Z" fill="#1A1A1A" transform="rotate(270 485 345)"/><rect x="580" y="270" width="150" height="150" fill="#1A1A1A"/><path d="M60,430 L230,430 A170,170 0 0 1 60,600Z" fill="#F7C59F" transform="rotate(270 145 515)"/><path d="M230,430 L400,430 A170,170 0 0 1 230,600Z" fill="#EFEFD0" transform="rotate(180 315 515)"/><rect x="410" y="440" width="150" height="150" fill="#1A1A1A"/><rect x="570" y="430" width="170" height="170" fill="url(#dotsa40)" opacity=".9"/><path d="M60,770 L145,600 L230,770Z" fill="#1A1A1A"/><rect x="240" y="610" width="150" height="150" fill="#EFEFD0"/><rect x="400" y="600" width="170" height="170" fill="url(#dotsa40)" opacity=".9"/><path d="M570,770 L655,600 L740,770Z" fill="#EFEFD0"/><circle cx="145" cy="855" r="79" fill="#EFEFD0"/><path d="M230,770 L400,770 A170,170 0 0 1 230,940Z" fill="#EFEFD0" transform="rotate(270 315 855)"/><path d="M400,770 L570,770 A170,170 0 0 1 400,940Z" fill="#EFEFD0" transform="rotate(180 485 855)"/><rect x="580" y="780" width="150" height="150" fill="#1A1A1A"/></g>
+<rect x="60" y="60" width="680" height="880" rx="6" fill="none" stroke="#1A1A1A" stroke-width="4"/>
+</svg>

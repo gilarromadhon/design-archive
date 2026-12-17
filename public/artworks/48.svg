@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+  <pattern id="dotsa48" width="14" height="14" patternUnits="userSpaceOnUse">
+    <circle cx="7" cy="7" r="3.2" fill="#1B1B1B"/>
+  </pattern>
+  <pattern id="linesa48" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="5" height="12" fill="#1B1B1B"/>
+  </pattern>
+  <clipPath id="framea48"><rect x="60" y="60" width="680" height="880" rx="6"/></clipPath>
+</defs>
+<rect width="800" height="1000" fill="#F2E8D5"/>
+<g clip-path="url(#framea48)"><rect x="60" y="60" width="680" height="880" fill="#F2E8D5"/><path d="M191.3,940 Q181.3,833.3 200.8,726.6 L239.2,726.6 Q258.7,833.3 248.7,940Z" fill="#F2E8D5" stroke="#1B1B1B" stroke-width="8"/><path d="M105.1,726.6 Q220,542.7 334.9,726.6Z" fill="#E4572E" stroke="#1B1B1B" stroke-width="8"/><circle cx="273.1" cy="663.1" r="11.4" fill="#F2E8D5"/><circle cx="168.5" cy="695.3" r="16" fill="#F2E8D5"/><circle cx="220.7" cy="660.9" r="14.1" fill="#F2E8D5"/><circle cx="248.6" cy="686.4" r="10.4" fill="#F2E8D5"/><path d="M364.7,940 Q354.7,809 376.5,677.9 L423.5,677.9 Q445.3,809 435.3,940Z" fill="#F2E8D5" stroke="#1B1B1B" stroke-width="8"/><path d="M258.9,677.9 Q400,452.2 541.1,677.9Z" fill="#E4572E" stroke="#1B1B1B" stroke-width="8"/><circle cx="456.8" cy="637.7" r="15.1" fill="#F2E8D5"/><circle cx="467" cy="593.7" r="14.3" fill="#F2E8D5"/><circle cx="355.9" cy="604.9" r="15.7" fill="#F2E8D5"/><circle cx="395.3" cy="609.2" r="13.7" fill="#F2E8D5"/><path d="M549.3,940 Q539.3,825.9 559.5,711.8 L600.5,711.8 Q620.7,825.9 610.7,940Z" fill="#F2E8D5" stroke="#1B1B1B" stroke-width="8"/><path d="M457.1,711.8 Q580,515.2 702.9,711.8Z" fill="#E4572E" stroke="#1B1B1B" stroke-width="8"/><circle cx="531.1" cy="661.7" r="9.3" fill="#F2E8D5"/><circle cx="593.1" cy="647.2" r="13.1" fill="#F2E8D5"/><circle cx="535.7" cy="672.8" r="17.5" fill="#F2E8D5"/><circle cx="573.3" cy="640.3" r="15.4" fill="#F2E8D5"/><path d="M533.1,230 C532,257.2 500.6,286.6 478.4,308.4 C456.2,330.2 425.3,361.6 400,360.8 C374.7,360 347.3,325.4 326.4,303.6 C305.5,281.8 277.3,257.3 274.5,230 C271.8,202.7 289.1,159.8 310,140 C330.9,120.2 370.8,110.4 400,111.3 C429.2,112.1 462.8,125.2 485,145 C507.2,164.8 534.2,202.8 533.1,230Z" fill="#2E86AB"/></g>
+<rect x="60" y="60" width="680" height="880" rx="6" fill="none" stroke="#1B1B1B" stroke-width="4"/>
+</svg>

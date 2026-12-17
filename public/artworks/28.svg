@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+  <pattern id="dotsa28" width="14" height="14" patternUnits="userSpaceOnUse">
+    <circle cx="7" cy="7" r="3.2" fill="#1A1A1A"/>
+  </pattern>
+  <pattern id="linesa28" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="5" height="12" fill="#1A1A1A"/>
+  </pattern>
+  <clipPath id="framea28"><rect x="60" y="60" width="680" height="880" rx="6"/></clipPath>
+</defs>
+<rect width="800" height="1000" fill="#FF6B35"/>
+<g clip-path="url(#framea28)"><rect x="60" y="60" width="680" height="880" fill="#FF6B35"/><rect x="70" y="100" width="150" height="150" fill="#EFEFD0"/><path d="M230,90 L400,90 A170,170 0 0 1 230,260Z" fill="#F7C59F" transform="rotate(0 315 175)"/><circle cx="485" cy="175" r="79" fill="#F7C59F"/><rect x="570" y="90" width="170" height="170" fill="url(#dotsa28)" opacity=".9"/><path d="M60,260 L230,260 A170,170 0 0 1 60,430Z" fill="#EFEFD0" transform="rotate(270 145 345)"/><circle cx="315" cy="345" r="79" fill="#F7C59F"/><path d="M400,430 L485,260 L570,430Z" fill="#F7C59F"/><path d="M570,430 L655,260 L740,430Z" fill="#EFEFD0"/><path d="M60,600 L145,430 L230,600Z" fill="#F7C59F"/><circle cx="315" cy="515" r="79" fill="#F7C59F"/><rect x="410" y="440" width="150" height="150" fill="#EFEFD0"/><path d="M570,430 L740,430 A170,170 0 0 1 570,600Z" fill="#EFEFD0" transform="rotate(0 655 515)"/><circle cx="145" cy="685" r="79" fill="#F7C59F"/><rect x="230" y="600" width="170" height="170" fill="url(#dotsa28)" opacity=".9"/><circle cx="485" cy="685" r="79" fill="#1A1A1A"/><path d="M570,600 L740,600 A170,170 0 0 1 570,770Z" fill="#EFEFD0" transform="rotate(90 655 685)"/><rect x="60" y="770" width="170" height="170" fill="url(#dotsa28)" opacity=".9"/><rect x="230" y="770" width="170" height="170" fill="url(#dotsa28)" opacity=".9"/><path d="M400,770 L570,770 A170,170 0 0 1 400,940Z" fill="#1A1A1A" transform="rotate(90 485 855)"/><rect x="570" y="770" width="170" height="170" fill="url(#dotsa28)" opacity=".9"/></g>
+<rect x="60" y="60" width="680" height="880" rx="6" fill="none" stroke="#1A1A1A" stroke-width="4"/>
+</svg>
